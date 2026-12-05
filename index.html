@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Name — Designer & Developer</title>
+<meta name="description" content="Portfolio of Your Name, a designer and developer who builds clear, fast, considered websites and products.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F1F2F6; --ink:#15171F; --muted:#5B6073; --accent:#2B3CF0; --tint:#CBD2FF; --line:#D5D8E3;
+  --display:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
+  --text:"Newsreader",Georgia,"Times New Roman",serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#10121A;--ink:#EDEEF4;--muted:#9AA0B6;--accent:#8C98FF;--tint:#262B54;--line:#262A3A;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#10121A;--ink:#EDEEF4;--muted:#9AA0B6;--accent:#8C98FF;--tint:#262B54;--line:#262A3A;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 1.15rem/1.65 var(--text);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(1.25rem,4vw,3rem)}
+
+/* header */
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;font-family:var(--display);font-weight:600;font-size:1rem}
+nav{display:flex;gap:1.5rem;align-items:center}
+nav a{text-decoration:none;color:var(--muted);font-weight:500}
+nav a:hover{color:var(--ink)}
+#theme{background:none;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:.3rem .8rem;font:500 .9rem var(--display);cursor:pointer}
+#theme:hover{border-color:var(--accent)}
+
+/* hero */
+.hero{padding:clamp(3rem,9vw,7rem) 0 clamp(3rem,7vw,5rem)}
+.hero h1{font-family:var(--display);font-size:clamp(3.6rem,14.5vw,12.5rem);line-height:.88;letter-spacing:-.04em;font-variation-settings:"wght" 300,"wdth" 100;font-weight:300;cursor:default;user-select:none}
+.hero h1 span{display:block}
+.hero h1 .second{color:var(--accent)}
+.hero-foot{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-top:clamp(2rem,5vw,4rem);align-items:end}
+.lede{font-size:clamp(1.3rem,2.4vw,1.75rem);line-height:1.4;max-width:30ch}
+.status{justify-self:end;text-align:right;font-family:var(--display);font-size:1rem;color:var(--muted)}
+.status b{display:inline-flex;align-items:center;gap:.5rem;color:var(--ink);font-weight:600}
+.status b::before{content:"";width:.6rem;height:.6rem;border-radius:50%;background:#1FA463;box-shadow:0 0 0 0 #1FA46388;animation:pulse 2.4s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px #1FA46300}100%{box-shadow:0 0 0 0 #1FA46300}}
+
+/* work */
+section{padding:clamp(3rem,7vw,6rem) 0;border-top:1px solid var(--line)}
+h2{font-family:var(--display);font-weight:700;font-size:clamp(1.8rem,4vw,2.8rem);letter-spacing:-.025em;line-height:1.1;margin-bottom:2.5rem}
+.projects{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(1.5rem,3vw,2.5rem)}
+.project{display:flex;flex-direction:column;gap:1rem;text-decoration:none}
+.project:nth-child(1){grid-column:span 7}
+.project:nth-child(2){grid-column:span 5;margin-top:4rem}
+.project:nth-child(3){grid-column:span 5}
+.project:nth-child(4){grid-column:span 7;margin-top:4rem}
+.cover{aspect-ratio:4/3;border-radius:6px;position:relative;overflow:hidden;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.project:hover .cover{transform:scale(.985)}
+.c1{background:var(--accent)}
+.c1::before{content:"";position:absolute;width:58%;aspect-ratio:1;border-radius:50%;background:var(--tint);left:10%;top:18%}
+.c1::after{content:"";position:absolute;width:34%;aspect-ratio:1;background:var(--ink);right:12%;bottom:14%;border-radius:0 100% 0 0}
+.c2{background:var(--ink)}
+.c2::before{content:"";position:absolute;inset:14% 18%;background:repeating-linear-gradient(90deg,var(--tint) 0 10px,transparent 10px 26px);border-radius:3px}
+.c2::after{content:"";position:absolute;width:26%;aspect-ratio:1;background:var(--accent);left:12%;bottom:12%;border-radius:50%}
+.c3{background:var(--tint)}
+.c3::before{content:"";position:absolute;left:12%;right:12%;top:20%;height:18%;background:var(--ink);border-radius:99px}
+.c3::after{content:"";position:absolute;left:12%;width:60%;top:48%;height:18%;background:var(--accent);border-radius:99px}
+.c4{background:linear-gradient(135deg,var(--accent) 0 50%,var(--ink) 50%)}
+.c4::before{content:"";position:absolute;width:40%;aspect-ratio:1;border:12px solid var(--tint);border-radius:50%;left:30%;top:28%}
+.meta{display:flex;justify-content:space-between;gap:1rem;align-items:baseline}
+.meta h3{font-family:var(--display);font-size:1.45rem;font-weight:650;letter-spacing:-.015em;line-height:1.2}
+.meta small{font:500 .95rem var(--display);color:var(--muted);white-space:nowrap}
+.project p{color:var(--muted);max-width:44ch}
+.project:hover h3{color:var(--accent)}
+
+/* about */
+.about{display:grid;grid-template-columns:5fr 7fr;gap:clamp(2rem,6vw,5rem)}
+.about h2{margin:0}
+.about p+p{margin-top:1.1em}
+.about p{max-width:60ch}
+.skills{margin-top:2.5rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.5rem 2rem}
+.skills h3{font:650 1rem var(--display);margin-bottom:.4rem}
+.skills ul{list-style:none;padding:0;color:var(--muted);font-size:1.05rem;line-height:1.7}
+
+/* experience */
+.row{display:grid;grid-template-columns:9rem 1fr auto;gap:1.5rem;padding:1.1rem 0;border-bottom:1px solid var(--line);align-items:baseline}
+.row:first-of-type{border-top:1px solid var(--line)}
+.row time{font:500 1rem var(--display);color:var(--muted)}
+.row strong{font:600 1.2rem var(--display)}
+.row span{color:var(--muted)}
+
+/* contact */
+.contact{text-align:left}
+.contact a.big{display:inline-block;font-family:var(--display);font-weight:700;font-size:clamp(2rem,7vw,5.5rem);letter-spacing:-.035em;line-height:1;text-decoration:none;border-bottom:.07em solid var(--accent);padding-bottom:.1em;word-break:break-word}
+.contact a.big:hover{color:var(--accent)}
+.links{display:flex;flex-wrap:wrap;gap:.5rem 1.75rem;margin-top:2.5rem;font:500 1.05rem var(--display)}
+.links a{color:var(--muted);text-decoration:none}
+.links a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+footer{padding:2rem 0 3rem;color:var(--muted);font:400 .95rem var(--display)}
+
+/* load-in: one orchestrated moment */
+.hero h1 span{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hero h1 .second{animation-delay:.12s}
+@keyframes rise{from{opacity:0;transform:translateY(.25em)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+@media (max-width:760px){
+  nav a:not(#theme){display:none}
+  .hero-foot,.about{grid-template-columns:1fr}
+  .status{justify-self:start;text-align:left}
+  .project:nth-child(n){grid-column:1/-1;margin-top:0}
+  .row{grid-template-columns:1fr;gap:.2rem}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a href="#top" aria-label="Your Name, home">Your Name</a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <button id="theme" type="button" aria-label="Switch colour theme">Theme</button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+    <div class="hero">
+      <h1 id="name" aria-label="Your Name"><span>Your</span><span class="second">Name</span></h1>
+      <div class="hero-foot">
+        <p class="lede">I design and build websites and products that are clear, fast, and easy to use.</p>
+        <p class="status"><b>Open for new projects</b><br>Based in Chennai, India · Working worldwide</p>
+      </div>
+    </div>
+  </div>
+
+  <section id="work">
+    <div class="wrap">
+      <h2>Selected work</h2>
+      <div class="projects">
+        <a class="project" href="#">
+          <div class="cover c1" role="img" aria-label="Abstract artwork for Harbor"></div>
+          <div class="meta"><h3>Harbor</h3><small>Product design, 2026</small></div>
+          <p>A shipping dashboard that cut daily check-in time for dock teams from twenty minutes to five.</p>
+        </a>
+        <a class="project" href="#">
+          <div class="cover c2" role="img" aria-label="Abstract artwork for Notebook Press"></div>
+          <div class="meta"><h3>Notebook Press</h3><small>Web, 2025</small></div>
+          <p>An online shop and editorial site for an independent stationery maker.</p>
+        </a>
+        <a class="project" href="#">
+          <div class="cover c3" role="img" aria-label="Abstract artwork for Tempo"></div>
+          <div class="meta"><h3>Tempo</h3><small>Mobile app, 2025</small></div>
+          <p>A habit tracker that adapts reminders to how busy your week looks.</p>
+        </a>
+        <a class="project" href="#">
+          <div class="cover c4" role="img" aria-label="Abstract artwork for Atlas Brand"></div>
+          <div class="meta"><h3>Atlas</h3><small>Brand identity, 2024</small></div>
+          <p>A visual identity and design system for a mapping startup, from logo to documentation.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about">
+      <h2>About</h2>
+      <div>
+        <p>I’m a designer and front-end developer with seven years of experience turning vague ideas into finished products. I like working in small teams where one person can move from sketch to shipped code.</p>
+        <p>My approach is simple: understand the problem, make the first version quickly, and keep refining it with real feedback. Outside work, I read, cook, and take long walks with a camera.</p>
+        <div class="skills">
+          <div><h3>Design</h3><ul><li>Interface design</li><li>Design systems</li><li>Brand identity</li></ul></div>
+          <div><h3>Development</h3><ul><li>HTML, CSS, JavaScript</li><li>React and TypeScript</li><li>Accessibility</li></ul></div>
+          <div><h3>Process</h3><ul><li>User research</li><li>Prototyping</li><li>Workshops</li></ul></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <h2>Experience</h2>
+      <div class="row"><time>2024 – Now</time><div><strong>Senior Designer</strong><br><span>Studio North</span></div><span>Remote</span></div>
+      <div class="row"><time>2021 – 2024</time><div><strong>Product Designer</strong><br><span>Lumen Labs</span></div><span>Chennai</span></div>
+      <div class="row"><time>2019 – 2021</time><div><strong>Front-end Developer</strong><br><span>Pixelwork</span></div><span>Bengaluru</span></div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Have a project in mind?</h2>
+      <a class="big" href="mailto:hello@example.com">hello@example.com</a>
+      <div class="links">
+        <a href="#">LinkedIn</a>
+        <a href="#">GitHub</a>
+        <a href="#">Dribbble</a>
+        <a href="#">Résumé (PDF)</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© <span id="yr">2026</span> Your Name. Designed and built by hand.</div></footer>
+
+<script>
+(function(){
+  var h=document.getElementById("name"),root=document.documentElement;
+  document.getElementById("yr").textContent=new Date().getFullYear();
+
+  // Name responds to the pointer: weight and width follow its position.
+  var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if(!reduce){
+    var spans=h.querySelectorAll("span");
+    function set(x,y){
+      spans.forEach(function(s,i){
+        var r=s.getBoundingClientRect();
+        var d=Math.min(1,Math.hypot(x-(r.left+r.width/2),y-(r.top+r.height/2))/600);
+        var w=Math.round(800-d*560), wd=Math.round(75+d*25);
+        s.style.fontVariationSettings='"wght" '+w+',"wdth" '+wd;
+      });
+    }
+    addEventListener("pointermove",function(e){set(e.clientX,e.clientY)},{passive:true});
+  } else {
+    h.style.fontVariationSettings='"wght" 700,"wdth" 100';
+  }
+
+  // Theme toggle (kept in memory for this visit; wrapped for safety).
+  var btn=document.getElementById("theme");
+  btn.addEventListener("click",function(){
+    var dark=root.getAttribute("data-theme")==="dark"||(!root.hasAttribute("data-theme")&&matchMedia("(prefers-color-scheme: dark)").matches);
+    root.setAttribute("data-theme",dark?"light":"dark");
+    try{localStorage.setItem("theme",dark?"light":"dark")}catch(e){}
+  });
+  try{var t=localStorage.getItem("theme");if(t)root.setAttribute("data-theme",t)}catch(e){}
+})();
+</script>
+</body>
+</html>
